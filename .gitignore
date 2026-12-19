@@ -2,3 +2,12 @@
 
 .vscode
 .specstory
+
+node_modules/
+results/
+tmp/
+*.log
+
+# Local model configs. Preset templates under bench/presets/ stay tracked.
+bench/.env*
+!bench/.env.example

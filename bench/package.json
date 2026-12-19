@@ -1,0 +1,20 @@
+{
+  "name": "llm-bench",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "bench": "node src/cli.js",
+    "report": "node scripts/perf-report.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "js-tiktoken": "^1.0.21",
+    "log-update": "^6.1.0",
+    "picocolors": "^1.1.1",
+    "undici": "^8.12.4"
+  }
+}
