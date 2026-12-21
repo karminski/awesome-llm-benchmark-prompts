@@ -15,6 +15,6 @@
     "js-tiktoken": "^1.0.21",
     "log-update": "^6.1.0",
     "picocolors": "^1.1.1",
-    "undici": "^8.12.4"
+    "undici": "^8.14.1"
   }
 }
